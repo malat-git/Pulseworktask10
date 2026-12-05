@@ -1,0 +1,146 @@
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:38:52.409Z"}
+{"duration":"4ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":200,"timestamp":"2026-12-05T08:39:05.174Z"}
+{"endpoint":"/favicon.ico","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:39:05.637Z"}
+{"duration":"5ms","endpoint":"/favicon.ico","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:39:05.641Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:40:11.927Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:40:17.971Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:40:47.429Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:40:53.680Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:41:12.768Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:41:18.758Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:41:35.527Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:41:42.755Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:42:03.314Z"}
+{"duration":"8ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:42:03.320Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:42:04.941Z"}
+{"duration":"6ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:42:04.947Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:42:12.010Z"}
+{"duration":"3ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:42:12.013Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:42:13.590Z"}
+{"duration":"2ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:42:13.592Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:42:59.398Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:44:37.734Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:44:52.721Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:45:06.336Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:45:19.155Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:45:40.203Z"}
+{"duration":"6ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:45:40.208Z"}
+{"duration":"799ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:45:55.383Z"}
+{"duration":"737ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:46:17.613Z"}
+{"duration":"703ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:46:25.940Z"}
+{"duration":"671ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:46:36.100Z"}
+{"duration":"683ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:46:42.156Z"}
+{"duration":"694ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:46:48.327Z"}
+{"duration":"687ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:46:54.626Z"}
+{"duration":"13ms","endpoint":"/me","level":"info","message":"API Request","method":"GET","statusCode":200,"timestamp":"2026-12-05T08:47:16.369Z"}
+{"duration":"7ms","endpoint":"/me","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:47:16.384Z"}
+{"duration":"2410ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:47:31.124Z"}
+{"duration":"3499ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:47:33.315Z"}
+{"duration":"3286ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:47:33.416Z"}
+{"duration":"757ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:47:44.675Z"}
+{"duration":"763ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:47:47.101Z"}
+{"duration":"747ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:48:11.761Z"}
+{"duration":"28ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:48:11.846Z"}
+{"duration":"69ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:48:11.883Z"}
+{"duration":"37ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:48:11.925Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:49:44.878Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:50:05.417Z"}
+{"duration":"669ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:51:01.003Z"}
+{"duration":"633ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:51:07.207Z"}
+{"duration":"12ms","endpoint":"/me","level":"info","message":"API Request","method":"GET","statusCode":200,"timestamp":"2026-12-05T08:51:12.718Z"}
+{"duration":"7ms","endpoint":"/me","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:51:12.727Z"}
+{"duration":"3427ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:51:31.884Z"}
+{"duration":"3924ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:51:32.596Z"}
+{"duration":"1828ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":400,"timestamp":"2026-12-05T08:51:33.714Z"}
+{"duration":"2927ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:51:34.331Z"}
+{"duration":"668ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":401,"timestamp":"2026-12-05T08:51:42.704Z"}
+{"duration":"752ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":400,"timestamp":"2026-12-05T08:52:12.107Z"}
+{"duration":"4119ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:52:35.131Z"}
+{"duration":"4477ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:52:35.699Z"}
+{"duration":"4269ms","endpoint":"/me/password","level":"info","message":"API Request","method":"PUT","statusCode":200,"timestamp":"2026-12-05T08:52:35.805Z"}
+{"duration":"778ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:53:20.425Z"}
+{"duration":"29ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:53:20.502Z"}
+{"duration":"66ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:53:20.535Z"}
+{"duration":"22ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:53:20.559Z"}
+{"duration":"661ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:53:28.469Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:54:00.182Z"}
+{"duration":"2ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:54:00.184Z"}
+{"duration":"780ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:54:32.025Z"}
+{"duration":"19ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:54:32.062Z"}
+{"duration":"36ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:54:32.077Z"}
+{"duration":"26ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:54:32.105Z"}
+{"duration":"9ms","endpoint":"/logout","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:54:35.922Z"}
+{"duration":"767ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:54:38.431Z"}
+{"duration":"25ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:54:38.483Z"}
+{"duration":"44ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:54:38.498Z"}
+{"duration":"29ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:54:38.529Z"}
+{"duration":"756ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:57:58.929Z"}
+{"duration":"20ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:57:58.979Z"}
+{"duration":"50ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:57:59.002Z"}
+{"duration":"40ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:57:59.045Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:58:09.945Z"}
+{"duration":"10ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:58:09.955Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:58:09.969Z"}
+{"duration":"3ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:58:09.972Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:58:15.030Z"}
+{"duration":"16ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:58:15.045Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:58:15.271Z"}
+{"duration":"2ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:58:15.274Z"}
+{"duration":"34ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:58:29.185Z"}
+{"duration":"31ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:58:29.219Z"}
+{"duration":"9ms","endpoint":"/logout","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:58:30.646Z"}
+{"duration":"761ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:58:32.871Z"}
+{"duration":"23ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:58:32.924Z"}
+{"duration":"38ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:58:32.937Z"}
+{"duration":"25ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:58:32.964Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:58:34.772Z"}
+{"duration":"3ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:58:34.775Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:58:34.781Z"}
+{"duration":"9ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:58:34.790Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:59:29.213Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T08:59:44.404Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:59:47.615Z"}
+{"duration":"11ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:59:47.625Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:59:47.826Z"}
+{"duration":"16ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:59:47.842Z"}
+{"duration":"854ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T08:59:53.163Z"}
+{"duration":"37ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:59:53.225Z"}
+{"duration":"81ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:59:53.263Z"}
+{"duration":"39ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T08:59:53.304Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:59:56.295Z"}
+{"duration":"3ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:59:56.299Z"}
+{"endpoint":"/api/activity","level":"warn","message":"Route not found","method":"GET","timestamp":"2026-12-05T08:59:56.309Z"}
+{"duration":"3ms","endpoint":"/api/activity","level":"info","message":"API Request","method":"GET","statusCode":404,"timestamp":"2026-12-05T08:59:56.313Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T09:00:59.285Z"}
+{"duration":"884ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T09:01:13.715Z"}
+{"duration":"45ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:01:13.774Z"}
+{"duration":"93ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:01:13.817Z"}
+{"duration":"37ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:01:13.856Z"}
+{"duration":"38ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":200,"timestamp":"2026-12-05T09:01:16.630Z"}
+{"duration":"24ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:01:16.658Z"}
+{"level":"info","message":"PulseWorks AI server running on port 5000","timestamp":"2026-12-05T09:05:36.106Z"}
+{"duration":"67ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:05:49.552Z"}
+{"duration":"42ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:05:49.603Z"}
+{"duration":"13ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":200,"timestamp":"2026-12-05T09:06:59.646Z"}
+{"duration":"9ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:06:59.671Z"}
+{"duration":"51ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:02.361Z"}
+{"duration":"39ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:02.403Z"}
+{"duration":"51ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":200,"timestamp":"2026-12-05T09:07:04.599Z"}
+{"duration":"119ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:04.725Z"}
+{"duration":"18ms","endpoint":"/api/auth/profile","level":"info","message":"API Request","method":"GET","statusCode":200,"timestamp":"2026-12-05T09:07:06.416Z"}
+{"duration":"7ms","endpoint":"/api/auth/profile","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:06.427Z"}
+{"duration":"39ms","endpoint":"/6b13c9fb9783421515b8415b","level":"info","message":"API Request","method":"GET","statusCode":200,"timestamp":"2026-12-05T09:07:06.432Z"}
+{"duration":"16ms","endpoint":"/6b13c9fb9783421515b8415b","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:06.463Z"}
+{"duration":"7454ms","endpoint":"/summary/6b13c9fb9783421515b8415b","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T09:07:17.205Z"}
+{"duration":"917ms","endpoint":"/login","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T09:07:29.675Z"}
+{"duration":"29ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:29.715Z"}
+{"duration":"56ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:29.737Z"}
+{"duration":"27ms","endpoint":"/stats","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:29.766Z"}
+{"duration":"13ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:32.043Z"}
+{"duration":"16ms","endpoint":"/","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:32.063Z"}
+{"duration":"6ms","endpoint":"/api/auth/profile","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:34.032Z"}
+{"duration":"4ms","endpoint":"/api/auth/profile","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:34.042Z"}
+{"duration":"37ms","endpoint":"/6b13a1f88304f2ccfb2aeb98","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:34.060Z"}
+{"duration":"19ms","endpoint":"/6b13a1f88304f2ccfb2aeb98","level":"info","message":"API Request","method":"GET","statusCode":304,"timestamp":"2026-12-05T09:07:34.082Z"}
+{"duration":"76431ms","endpoint":"/summary/6b13a1f88304f2ccfb2aeb98","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T09:08:52.768Z"}
+{"duration":"6999ms","endpoint":"/summary/6b13a1f88304f2ccfb2aeb98","level":"info","message":"API Request","method":"POST","statusCode":200,"timestamp":"2026-12-05T09:09:15.782Z"}
